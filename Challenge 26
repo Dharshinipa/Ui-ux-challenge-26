@@ -1,0 +1,73 @@
+
+# 📌 Challenge #25 – Basic Breadcrumb Navigation
+
+## 🎯 Objective
+
+Design a **simple breadcrumb navigation component** commonly used on websites to show a user's location within a hierarchical structure.
+
+---
+
+## 🖼️ Preview
+
+Example:
+`Home > Products > Category > Current Page`
+
+* First items are **links**.
+* The **last item** is not a link (represents the current page)
+
+
+## 🛠️ UI Design Instructions
+
+### 1. Layout
+
+* Place the breadcrumb **horizontally** at the top of the page content.
+* Align it **left with the main content** area.
+
+### 2. Structure
+
+* Use a **series of text items** (e.g., Home, Products, Category).
+* Separate them with a **symbol** like `>` or `/`.
+* The **last item** should be styled differently and **not clickable**.
+
+### 3. Typography
+
+* Font size: **14px–16px** (small, neat text).
+* Normal weight for links.
+* Slightly **bold or darker** for the current page item.
+
+### 4. Colors
+
+* Links → **blue/gray muted tone**.
+* Hover → darker shade or underline.
+* Separators → **light gray (#aaa)**.
+* Current page → **black/darker** for emphasis.
+
+### 5. Spacing
+
+* Add **8px spacing** around separators.
+* Keep the breadcrumb **compact**, with minimal top/bottom padding.
+
+### 6. Icons (Optional)
+
+* Use a **chevron icon (›)** instead of `>`.
+* Keep icons **small and aligned** with text.
+
+### 7. Responsive Behavior
+
+* **Desktop** → Show full path.
+* **Mobile** → Shorten spacing or replace middle items with `…`.
+
+### 8. Final Touch
+
+* Transparent background to blend with the page.
+* Ensure **high contrast** between text and background.
+* Maintain a **clean and minimal style**.
+
+---
+
+## ✅ Key Points
+
+* Breadcrumb shows hierarchy and improves navigation.
+* Always keep the **last item non-clickable**.
+* Use **consistent spacing and colors** for readability.
+
